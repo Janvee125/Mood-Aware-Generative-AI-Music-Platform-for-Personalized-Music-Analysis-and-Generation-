@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Colab and Local environment files
+.ipynb_checkpoints/
+.config/
+sample_data/
+
+# Datasets and Large Files
+DEAM_audio/
+*.zip
+*.wav
+*.mp3
+*.flac
+*.ogg
